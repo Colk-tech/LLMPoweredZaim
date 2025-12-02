@@ -4,4 +4,8 @@ version = "0.1.0"
 description = "An application that integrates LLM with the Zaim API."
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "injector>=0.23.0",
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.12.0",
+]
